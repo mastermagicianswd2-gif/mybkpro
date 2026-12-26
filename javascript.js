@@ -1,5 +1,5 @@
 // ===== KONFIGURASI (WAJIB DIISI) =====
-const GAS_URL = 'https://script.google.com/macros/s/ID_DEPLOYMENT/exec';
+const GAS_URL = 'https://script.google.com/macros/s/AKfycbwtPNWh6G4fWKvsP0jZGwDArJj9SkniVtk3DIQ-ClYFow40DpdLejiMZgZyeR1ymh6J0Q/exec';
 const GOOGLE_CLIENT_ID = ''; // kosongkan jika tidak memakai login Google
 
     /* =====================================================================
