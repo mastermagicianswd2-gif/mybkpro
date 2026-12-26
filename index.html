@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MY BK PRO — Sistem Administrasi Bimbingan &amp; Konseling</title>
+
+  <!-- Font Inter sesuai Sistem Desain Institutional Clarity -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN dengan Token Warna Institutional Clarity -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              DEFAULT: '#1E3A5F',
+              deep: '#152B47',
+              sidebar: '#0F2440',
+            },
+            accent: {
+              DEFAULT: '#7DB9E8',
+              dark: '#1E648E',
+              soft: '#CBE6FF',
+            },
+            surface: {
+              DEFAULT: '#F5F9FC',
+              card: '#FFFFFF',
+            },
+            ink: {
+              DEFAULT: '#111827',
+              muted: '#475569',
+            },
+            borderSlate: '#E2E8F0',
+            status: {
+              activeBg: '#DCFCE7',
+              activeText: '#166534',
+              pendingBg: '#FEF9C3',
+              pendingText: '#854D0E',
+              dangerBg: '#FEE2E2',
+              dangerText: '#991B1B',
+              draftBg: '#F1F5F9',
+              draftText: '#475569',
+            },
+          },
+          borderRadius: {
+            ctrl: '8px',
+            card: '12px',
+          },
+          boxShadow: {
+            soft: '0 2px 8px rgba(0, 0, 0, 0.08)',
+            paper: '0 8px 24px rgba(15, 36, 64, 0.14)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons & Chart.js -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="https://accounts.google.com/gsi/client" async></script>
+</head>
+<body class="min-h-screen antialiased">
+  <!-- Kontainer Utama Aplikasi -->
+  <div id="app-root"></div>
+
+  <!-- Kontainer Tersembunyi Khusus Cetak A4 / PDF -->
+  <div id="print-area"></div>
+
+  <!-- Kontainer Modal Global & Konfirmasi -->
+  <div id="modal-root"></div>
+
+  <!-- Kontainer Bottom Sheet Menu Lainnya (Mobile) -->
+  <div id="more-sheet-root"></div>
+
+  <!-- Kontainer Toast Notifikasi -->
+  <div id="toast-root" class="fixed bottom-20 md:bottom-5 right-4 z-[90] flex flex-col gap-2 max-w-sm w-[calc(100vw-2rem)] pointer-events-none"></div>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
